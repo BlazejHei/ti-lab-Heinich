@@ -18,6 +18,7 @@ $cennik=[
     <title>Szprycha - serwis rowerowy</title>
     <link rel="stylesheet" href="style.css">
     <script src="app.js" defer></script>
+    <script src="cennik.js" defer></script>
 </head>
 <body>
     <header class="site-header">
@@ -63,11 +64,12 @@ $cennik=[
         </section>
         <section id="cennik">
             <h2>Cennik</h2>
+            <p id="status" role="status"></p>
             <table class="price-table">
                 <thead>
                     <tr><th>Usługa</th><th class="num">Cena</th></tr>
                 </thead>
-                <tbody>
+                <tbody id="cennik-body">
                     <?php foreach($cennik as $usluga): ?>
                     <tr>
                         <td><?= htmlspecialchars($usluga['nazwa']) ?></td>
